@@ -1,0 +1,68 @@
+nav{
+    height: 64px;
+    background-color: black;
+    width: 100%;
+}
+section{
+    height: 640px;
+}
+.section-div{
+    height: 640px;
+}
+.inp{
+    width: 877px;
+    height: 44px;
+    background-color: #f3f3f3;
+    border: none;
+}
+.login{
+    width: 375px;
+    height: 89px;
+    border: 1px solid #fafafa;
+}
+.btn{
+    width: 63px;
+    height: 36px;
+    
+}
+.suggestion{
+    height: 433px;
+}
+.card1{
+    width: 372px;
+    height: 160px;
+    background-color: #f3f3f3;
+    border-radius: 10px;
+}
+.card1 span{
+    font-size: 15px;
+    height: 30px;
+}
+.card1 div{
+    height: 50px;
+}
+.detail-btn{
+    width: 69px;
+    height: 36px;
+    border: none;
+    background-color: white;
+    border-radius: 20px;
+}
+.account{
+    height: 500px;
+}
+.btn-2{
+    height: 48px;
+    width: 217px;
+    background-color: black;
+    color: white;
+    border-radius: 10px;
+    border: none;
+}
+.qr{
+    height: 278px;
+    background-color: #f6f6f6;
+}
+.h1{
+    margin-top: 10px;
+}

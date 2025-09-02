@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Uber</title>
+    <!-- Link Bootstrap -->
+     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+     <!-- link css -->
+      <link rel="stylesheet" href="style.css">
+      <!-- link remix icon  -->
+       <link
+    href="https://cdn.jsdelivr.net/npm/remixicon@4.5.0/fonts/remixicon.css"
+    rel="stylesheet"
+/>
+<!-- link Favicon -->
+ <link rel="shortcut icon" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAQYAAACUCAMAAABGMnfyAAAAaVBMVEUAAAD///+wsLAODg6GhoYJCQmrq6tPT09cXFygoKARERHa2tqDg4OUlJSZmZlqampHR0fx8fHq6urHx8dCQkLPz8/g4OBVVVW9vb1xcXEkJCR3d3eNjY0yMjJiYmL5+fk7OzsZGRkrKyu299oPAAADrUlEQVR4nO3Z67KqIAAFYLXUDMsUUbxX7/+QRy6aWM149sW93bO+XwbaxBIUyLIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAADg+xyvl8vFv82L735f2vQHpTi4/8APW5ef2b3DrPToiVJnZ7m1OAiOP/LbVuSTlzEEQwx7cXBGDIgBMSAGATFIiEFCDNLrGHZpfnmaaA1uafq27vdbGsMtdWJbolE5O3t33zNVx8LGHUprxhiJrLLlSddF39+ST1kYQ8rth6QwZtfNKX7UxXWjix3xMbxSWVys05oPWxZD1dkGno6nui0z62iuKuR8fE9U4Z/oDUSl0CXJcN+ZP5xaZLobjJWZykHGoCv/Rm+QiHOuqn1AVSTsos7MVUOZFxZF7agPRD4rvfFCznm+crP+1+IYAt2SJlT93FMPSvkhCXQoBy5DcsSxjiGp83tZ7tZqzwctjKGrJpfIh0EsS2rV0nFecXdEDp2ITMUQ//Z+oCyMoZrWprLvc/FKUB1lcq9LmRG1hhjCb2/Bl1gWg2POjA7yPvdP/0g+F5ppXZuI/lHqGOLv/v1fZFEM3ay+pPpGi9lEF5iVRI8Yb+gWW7AoBt7M6gtZfbfEgyAOqnCiEhF1no7hvFY7PuljSys5KujVst+hOobTWu34pEUx7OdX5WKmRNL3MbBNxjCf65aeEUM9v+rPxZDSV+1UC6IxhmC+hJ4Oiph7T5z9xmIo5UKQztp5SIwY+gabQlHazyNFp0jerBc2FYN1kp3YfBUMs4W3L0ymnxhy+e29/uJtxVDIdSE3yq6ZGYPNzd4i35dxqwdH1r784m3F0KgNlWnPdvUey2QybTw8jmr9JNZWKkNjF4bqucK2YrBq2ajp2mnYaZquMKdrA9l2tbSqZKV3My5m8mBjMQytpvqe5uOWmrHQHoeNarl+Irhq64kMu1Hq/Wtfre3FcNEbZXbmnAM+2W4zt11sGuZ+5OmQuN6XvSfqM6kPfnvS3yS7w9ZisKLMnkkyI4Ysnp/weIWmTxdvdFD044CZW66kqo0YwpAY9TGf7NGn3Lw40cNnezH0awjyaEvmXCxzTXGyfP646TE191JuNXv0loQO7xw5L9vKCnOQnh2WJUlGuNdPA9zI6WfElWu5B3HQuv3I8TjpTyDU2T9tLDahR/vKjPGgGhejlbjyt2/Mv5C2RRHl87+kHso8KorD9XVlk0dR67+/GAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAABgPf8AdjQxdvMq+2AAAAAASUVORK5CYII=" type="image/x-icon">
+</head>
+<body>
+    <nav class="navbar navbar-expand-lg position-fixed">
+  <div class="container-fluid">
+    <a class="navbar-brand text-white ms-5" href="#">Uber</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarSupportedContent">
+      <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+        <li class="nav-item">
+          <a class="nav-link active text-white" aria-current="page" href="#">Ride</a>
+        </li>
+         <li class="nav-item">
+          <a class="nav-link active text-white" aria-current="page" href="#">Drive</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link text-white" href="#">Bussiness</a>
+        </li>
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle text-white" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+            About
+          </a>
+          <ul class="dropdown-menu">
+            <li><a class="dropdown-item" href="#">Action</a></li>
+            <li><a class="dropdown-item" href="#">Another action</a></li>
+            <li><hr class="dropdown-divider"></li>
+            <li><a class="dropdown-item" href="#">Something else here</a></li>
+          </ul>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link disabled" aria-disabled="true">Disabled</a>
+        </li>
+      </ul>
+      <form class="d-flex" role="search">
+            <li class="text-white me-3 mt-1" type="none"><i class="ri-globe-fill"></i>En</li>
+            <li class="text-white me-3 mt-1" type="none">Help</li>
+            <li class="text-white me-4 mt-1" type="none">Login</li>
+        <button class="btn btn-light rounded-pill" type="submit">Sign Up</button>
+      </form>
+    </div>
+  </div>
+</nav>
+<section>
+    <div class="d-flex justify-content-between align-items-center section-div flex-column">
+        <h1 class="text-center h1 mt-5 fw-bolder fs-1">Move With Uber</h1>
+        <input type="text " class="inp rounded" placeholder="Pickup location">
+    
+        <div class="login d-flex align-items-center justify-content-center">
+            <p>Log in to see your recent activity</p>
+            <button class="btn bg-dark text-white ms-3 mb-2">Login</button>
+        </div>
+    </div>
+</section>
+<section class="suggestion d-flex justify-content-center ">
+    <div class="row container gap-4">
+        <h1 class="mt-2 mb-3 fw-bold">Suggetions</h1>
+        <div class="col-4 card1 ">
+            <p class="mt-1 ms-1 fw-bold">Ride</p>
+            <div class="d-flex ">
+                <span >Go anywhere with Uber. Request a ride, hop in, and go.</span>
+                <img src="https://mobile-content.uber.com/launch-experience/ride.png" alt="" height="100px">
+            </div>
+            <button class="detail-btn mt-2 ">Details</button>
+        </div>
+         <div class="col-4 card1">
+           <p class="mt-1 ms-1 fw-bold">Intercity</p>
+            <div class="d-flex ">
+                <span >Go anywhere with Uber. Request a ride, hop in, and go.</span>
+                <img src="https://mobile-content.uber.com/launch-experience/ride.png" alt="" height="100px">
+            </div>
+            <button class="detail-btn mt-2 ">Details</button>
+            
+        </div>
+         <div class="col-4 card1">
+             <p class="mt-1 ms-1 fw-bold">Reserve</p>
+            <div class="d-flex ">
+                <span >Go anywhere with Uber. Request a ride, hop in, and go.</span>
+                <img src="https://mobile-content.uber.com/uber_reserve/reserve_clock.png" alt="" height="100px">
+            </div>
+            <button class="detail-btn mt-2 ">Details</button>
+        </div>
+         <div class="col-4 card1">
+             <p class="mt-1 ms-1 fw-bold">Intercity</p>
+            <div class="d-flex ">
+                <span >Go anywhere with Uber. Request a ride, hop in, and go.</span>
+                <img src="https://mobile-content.uber.com/launch-experience/Hourly2021.png" alt="" height="100px">
+            </div>
+            <button class="detail-btn mt-2 ">Details</button>
+        </div>
+    </div>
+</section>
+<section class="account">
+     <div class="d-flex justify-content-center mt-5">
+       <div class="row container">
+        <div class="col-6 d-flex justify-content-evenly flex-column">
+          <h1 class="mt-5 fw-bold">Log in to see your account <br> details</h1>
+          <span>View past trips, tailored suggestions, support resources, <br>and more.</span>
+          <div>
+            <button class="btn-2">Login to Your Account</button>
+            <a href="" class="text-dark">create an Account</a>
+          </div>
+        </div>
+        <div class="col-6">
+          <img src="https://www.uber-assets.com/image/upload/v1753139368/assets/85/0e6b6d-a29e-4960-bcab-46de99547d24/original/Signup-roundededge-1.svg" alt="">
+        </div>
+      </div>
+     </div>
+</section>
+<section class="account">
+     <div class="d-flex justify-content-center mt-5">
+       <div class="row container">
+      
+        <div class="col-6">
+          <img src="https://www.uber-assets.com/image/upload/f_auto,q_auto:eco,c_fill,h_1152,w_1152/v1684855112/assets/96/4dd3d1-94e7-481e-b28c-08d59353b9e0/original/earner-illustra.png" alt="" height="558px">
+        </div>
+          <div class="col-6 d-flex justify-content-center gap-3 flex-column">
+          <h1 class="mt-5 fw-bold">Drive when you want,<br> make what you need</h1>
+          <span>Make money on your schedule with deliveries or rides—or both. <br> You can use your own car or choose a rental <br> through Uber.</span>
+          <div>
+            <button class="btn-2">Get Started</button>
+            <a href="" class="text-dark">Already have an account?Sign in</a>
+          </div>
+        </div>
+      </div>
+     </div>
+</section>
+<section class="account1 mt-5">
+     <div class="d-flex justify-content-center mt-5">
+       <div class="row container mt-5">
+          <div class="col-6 d-flex justify-content-center gap-3 flex-column">
+          <h1 class="mt-5 fw-bold">The Uber you know, <br> reimagined for business</h1>
+          <span>Uber for Business is a platform for managing global rides and meals, and <br> local deliveries, for companies of any size.</span>
+          <div>
+            <button class="btn-2">Get Started</button>
+            <a href="" class="text-dark">Check out our Solutions</a>
+          </div>
+        </div>
+        <div class="col-6">
+          <img src="https://www.uber-assets.com/image/upload/f_auto,q_auto:eco,c_fill,h_1152,w_1152/v1684887108/assets/76/baf1ea-385a-408c-846b-59211086196c/original/u4b-square.png" alt="" width="558px">
+        </div>
+      </div>
+     </div>
+</section>
+<section class="account3">
+     <div class="d-flex justify-content-center mt-5">
+       <div class="row container">
+      
+        <div class="col-6">
+          <img src="https://www.uber-assets.com/image/upload/f_auto,q_auto:eco,c_fill,h_1152,w_1152/v1696243819/assets/18/34e6fd-33e3-4c95-ad7a-f484a8c812d7/original/fleet-management.jpg" alt="" height="558px">
+        </div>
+          <div class="col-6 d-flex justify-content-center gap-3 flex-column">
+          <h1 class="mt-5 fw-bold">Make money by renting <br> out your car</h1>
+          <span>Connect with thousands of drivers and earn more per week <br> with Uber’s free fleet management tools.</span>
+          <div>
+            <button class="btn-2">Get Started</button>
+          </div>
+        </div>
+      </div>
+     </div>
+</section>
+<section class="qr">
+   <h1>its Easier in the App</h1>
+   <div>
+    <div class="col-6 last-card">
+      <img src="https://www.uber-assets.com/image/upload/f_auto,q_auto:eco,c_fill,h_2304,w_2304/v1690807720/assets/a5/9986ad-0d9f-4396-8539-389bce97f579/original/Final-Download-Uber-App.png" alt="" height="150">
+      <div class="">
+        <h2>Download the Uber App </h2>
+      <span>Scan to Download</span>
+      </div>
+      <i class="ri-arrow-right-line"></i>
+    </div>
+    <div class="col-6"></div>
+   </div>
+</section>
+</body>
+</html>
